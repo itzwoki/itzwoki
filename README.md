@@ -70,20 +70,18 @@ Focused on API development, system integrations, database optimization, multi-te
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 
 </div>
+
 ---
 ## 🚀 Engineering Highlights
 
-| Area | Engineering Contributions |
-|---|---|
-| **Document Engineering** | PDF, DOCX, HTML, and text processing; dynamic templates, annotations, form editing, and conversion workflows. |
-| **Infrastructure** | Contributed to migrating legacy document-conversion workloads to Kubernetes, helping reduce infrastructure costs by approximately $2,000/month. |
-| **Enterprise Applications** | Finance calculation platforms, dealer quoting, proposals, onboarding, and application lifecycle workflows. |
-| **Database Engineering** | PostgreSQL indexing, query optimization, range-conflict validation, and advisory locking. |
-| **Multi-Tenant Systems** | Tenant configuration, authentication, authorization, and role-based access control. |
-| **Business Logic** | Financial calculations, rule matching, transactional updates, and batch-processing workflows. |
-| **Observability** | Grafana monitoring and production error investigation. |
-
----
+| Domain | What I Shipped | Key Signals |
+| :--- | :--- | :--- |
+| **Document Engine** | Lead dev on PDF, DOCX, HTML & text workflows: dynamic templates, form editing, annotations, watermarks, bookmarks & conversion | `Lead Dev` · `S3` |
+| **Infra & Cost** | Migrated legacy VM PDF-conversion services to Kubernetes and wired Grafana error tracking | `-$2,000/mo` · `K8s` |
+| **Finance & Quoting** | Built quoting, proposals, onboarding, underwriting & lifecycle flows for **LANE** (BMW finance) and **Link** (UK dealer + Salesforce) | `Multi-App` · `CRM` |
+| **Data & Locking** | Implemented PostgreSQL range-conflict checks, advisory locking, indexing, query optimization & connection pooling | `Concurrency` · `SQL` |
+| **Rules & Subsidies** | Shipped rule-priority matching, transactional replacements, batch reads & finance-breakdown calculations | `Idempotent` · `Txns` |
+| **Auth & Tenants** | Worked on **UMS** (auth/authz), **Index** (tenant config) & RBAC across multi-tenant services | `RBAC` · `Tenants` |
 
 ## 🤝 Let's Connect
 
