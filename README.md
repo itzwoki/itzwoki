@@ -1,23 +1,7 @@
 <!-- HEADER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:090D16,45:1D4ED8,78:7C3AED,100:06B6D4&height=215&section=header&text=ItzWoki&fontSize=62&fontColor=FFFFFF&fontAlignY=44&desc=SYSTEMS%20THAT%20DON'T%20FLINCH%20UNDER%20LOAD&descAlignY=69&stroke=58A6FF&strokeWidth=2&animation=twinkling" width="100%" />
-</p>
-
-<h3 align="center">Senior Software Engineer | Backend & Full-Stack Engineering</h3>
-
-<p align="center">
-  <a href="https://linkedin.com/in/muhammad-waqas-41635b288">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:abdullahwaqas22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Lahore-Pakistan-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs;Crafting+Modern+Full-Stack+Applications;Solving+Complex+Engineering+Problems" />
+  <img src="./banner.svg" alt="ItzWoki Banner" width="100%" />
 </p>
 
 ---
