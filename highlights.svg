@@ -1,49 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 448" width="1200" height="448">
-  <rect width="1200" height="448" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" width="900" height="584">
+  <defs>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" />
+      <stop offset="70%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.3; }
+      }
+      @keyframes slideLine {
+        0%   { transform: translateX(-420px); }
+        100% { transform: translateX(900px); }
+      }
+      .live-dot {
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .accent-runner {
+        animation: slideLine 6s linear infinite;
+      }
+    </style>
+  </defs>
 
   
-  <rect x="1" y="1" width="1198" height="46" rx="9" fill="#161b22" />
-  <line x1="1" y1="47" x2="1199" y2="47" stroke="#30363d" />
-  <text x="24" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Domain</text>
-  <text x="230" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">What I Shipped</text>
-  <text x="1020" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Signals</text>
+  <rect width="900" height="584" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
 
   
-  <line x1="214" y1="1" x2="214" y2="447" stroke="#21262d" />
-  <line x1="1004" y1="1" x2="1004" y2="447" stroke="#21262d" />
+  <rect x="1.5" y="1.5" width="897" height="62" rx="10.5" fill="#161b22" />
+  <line x1="1.5" y1="63.5" x2="898.5" y2="63.5" stroke="#30363d" stroke-width="1.5" />
 
   
-  <text x="24" y="84" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Document Engine</text>
-  <text x="230" y="84" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Lead dev on PDF, DOCX, HTML &amp; text: templates, forms, annotations, watermarks &amp; conversion</text>
-  <text x="1020" y="84" fill="#79c0ff" font-family="ui-monospace, monospace" font-size="12">Lead Dev · S3</text>
-  <line x1="1" y1="113" x2="1199" y2="113" stroke="#21262d" />
+  <g clip-path="url(#headerClip)">
+    <rect class="accent-runner" x="0" y="61.5" width="320" height="2" fill="url(#topAccent)" />
+  </g>
+  <defs>
+    <clipPath id="headerClip">
+      <rect x="1.5" y="59" width="897" height="6" />
+    </clipPath>
+  </defs>
+
+  <circle class="live-dot" cx="30" cy="41" r="4.5" fill="#3fb950" />
+  <text x="44" y="46" fill="#9ea7b3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Domain</text>
+  <text x="216" y="46" fill="#9ea7b3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">What I Shipped</text>
+  <text x="708" y="46" fill="#9ea7b3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Signals</text>
 
   
-  <text x="24" y="150" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Infra &amp; Cost</text>
-  <text x="230" y="150" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Migrated legacy VM PDF-conversion services to Kubernetes; added Grafana error tracking</text>
-  <text x="1020" y="150" fill="#7ee787" font-family="ui-monospace, monospace" font-size="12">-$2,000/mo · K8s</text>
-  <line x1="1" y1="179" x2="1199" y2="179" stroke="#21262d" />
+  <line x1="202" y1="1.5" x2="202" y2="582.5" stroke="#21262d" stroke-width="1.5" />
+  <line x1="694" y1="1.5" x2="694" y2="582.5" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="216" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Finance &amp; Quoting</text>
-  <text x="230" y="216" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Quoting, proposals, onboarding &amp; underwriting for LANE (BMW finance) &amp; Link (UK + CRM)</text>
-  <text x="1020" y="216" fill="#d2a8ff" font-family="ui-monospace, monospace" font-size="12">LANE · Link · CRM</text>
-  <line x1="1" y1="245" x2="1199" y2="245" stroke="#21262d" />
+  <text x="24" y="103" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Document</text>
+  <text x="24" y="126" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Engine</text>
+  <text x="216" y="103" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Lead dev on PDF, DOCX, HTML &amp; text: templates,</text>
+  <text x="216" y="126" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">forms, annotations, watermarks &amp; conversion</text>
+  <text x="708" y="115" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Lead Dev · S3</text>
+  <line x1="1.5" y1="150" x2="898.5" y2="150" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="282" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Data &amp; Locking</text>
-  <text x="230" y="282" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">PostgreSQL range-conflict checks, advisory locking, indexing, query tuning &amp; pooling</text>
-  <text x="1020" y="282" fill="#79c0ff" font-family="ui-monospace, monospace" font-size="12">Postgres · Locks</text>
-  <line x1="1" y1="311" x2="1199" y2="311" stroke="#21262d" />
+  <text x="24" y="190" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Infra &amp; Cost</text>
+  <text x="216" y="190" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Migrated legacy VM PDF conversion to Kubernetes;</text>
+  <text x="216" y="213" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">wired Grafana error tracking</text>
+  <text x="708" y="202" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">-$2,000/mo · K8s</text>
+  <line x1="1.5" y1="236" x2="898.5" y2="236" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="348" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Rules &amp; Subsidies</text>
-  <text x="230" y="348" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Rule-priority matching, transactional replacements, batch reads &amp; finance breakdowns</text>
-  <text x="1020" y="348" fill="#ffa657" font-family="ui-monospace, monospace" font-size="12">Txns · Idempotent</text>
-  <line x1="1" y1="377" x2="1199" y2="377" stroke="#21262d" />
+  <text x="24" y="276" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Finance &amp;</text>
+  <text x="24" y="299" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Quoting</text>
+  <text x="216" y="276" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Quoting, proposals, onboarding &amp; underwriting for</text>
+  <text x="216" y="299" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">LANE (BMW finance) &amp; Link (UK + Salesforce)</text>
+  <text x="708" y="288" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">LANE · Link · CRM</text>
+  <line x1="1.5" y1="322" x2="898.5" y2="322" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="414" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Auth &amp; Tenants</text>
-  <text x="230" y="414" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">UMS (auth/authz), Index (tenant configuration) &amp; RBAC across multi-tenant services</text>
-  <text x="1020" y="414" fill="#7ee787" font-family="ui-monospace, monospace" font-size="12">UMS · Index · RBAC</text>
+  <text x="24" y="362" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Data &amp;</text>
+  <text x="24" y="385" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Locking</text>
+  <text x="216" y="362" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">PostgreSQL range-conflict checks, advisory locks,</text>
+  <text x="216" y="385" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">indexing, query tuning &amp; connection pooling</text>
+  <text x="708" y="374" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Postgres · Locks</text>
+  <line x1="1.5" y1="408" x2="898.5" y2="408" stroke="#21262d" stroke-width="1.5" />
+
+  
+  <text x="24" y="448" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Rules &amp;</text>
+  <text x="24" y="471" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Subsidies</text>
+  <text x="216" y="448" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Rule-priority matching, transactional replacements,</text>
+  <text x="216" y="471" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">batch reads &amp; finance-breakdown calculations</text>
+  <text x="708" y="460" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Txns · Idempotent</text>
+  <line x1="1.5" y1="494" x2="898.5" y2="494" stroke="#21262d" stroke-width="1.5" />
+
+  
+  <text x="24" y="534" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Auth &amp;</text>
+  <text x="24" y="557" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Tenants</text>
+  <text x="216" y="534" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">UMS (auth/authz), Index (tenant configuration)</text>
+  <text x="216" y="557" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">&amp; RBAC across multi-tenant enterprise services</text>
+  <text x="708" y="546" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">UMS · Index · RBAC</text>
 </svg>
