@@ -5,11 +5,9 @@
 </p>
 
 ---
-## 👨‍💻 About Me
-
-Senior Software Engineer with 6 years of experience building scalable enterprise applications, backend services, and full-stack solutions.
-
-Focused on API development, system integrations, database optimization, multi-tenant architecture, and production engineering.
+<p align="center">
+  <img src="./about.svg" alt="About Muhammad Waqas" width="100%" />
+</p>
 
 ---
 ## 🛠️ Tech Stack
