@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 448" width="1200" height="448">
+  <rect width="1200" height="448" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  
+  <rect x="1" y="1" width="1198" height="46" rx="9" fill="#161b22" />
+  <line x1="1" y1="47" x2="1199" y2="47" stroke="#30363d" />
+  <text x="24" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Domain</text>
+  <text x="230" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">What I Shipped</text>
+  <text x="1020" y="29" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Signals</text>
+
+  
+  <line x1="214" y1="1" x2="214" y2="447" stroke="#21262d" />
+  <line x1="1004" y1="1" x2="1004" y2="447" stroke="#21262d" />
+
+  
+  <text x="24" y="84" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Document Engine</text>
+  <text x="230" y="84" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Lead dev on PDF, DOCX, HTML &amp; text: templates, forms, annotations, watermarks &amp; conversion</text>
+  <text x="1020" y="84" fill="#79c0ff" font-family="ui-monospace, monospace" font-size="12">Lead Dev · S3</text>
+  <line x1="1" y1="113" x2="1199" y2="113" stroke="#21262d" />
+
+  
+  <text x="24" y="150" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Infra &amp; Cost</text>
+  <text x="230" y="150" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Migrated legacy VM PDF-conversion services to Kubernetes; added Grafana error tracking</text>
+  <text x="1020" y="150" fill="#7ee787" font-family="ui-monospace, monospace" font-size="12">-$2,000/mo · K8s</text>
+  <line x1="1" y1="179" x2="1199" y2="179" stroke="#21262d" />
+
+  
+  <text x="24" y="216" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Finance &amp; Quoting</text>
+  <text x="230" y="216" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Quoting, proposals, onboarding &amp; underwriting for LANE (BMW finance) &amp; Link (UK + CRM)</text>
+  <text x="1020" y="216" fill="#d2a8ff" font-family="ui-monospace, monospace" font-size="12">LANE · Link · CRM</text>
+  <line x1="1" y1="245" x2="1199" y2="245" stroke="#21262d" />
+
+  
+  <text x="24" y="282" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Data &amp; Locking</text>
+  <text x="230" y="282" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">PostgreSQL range-conflict checks, advisory locking, indexing, query tuning &amp; pooling</text>
+  <text x="1020" y="282" fill="#79c0ff" font-family="ui-monospace, monospace" font-size="12">Postgres · Locks</text>
+  <line x1="1" y1="311" x2="1199" y2="311" stroke="#21262d" />
+
+  
+  <text x="24" y="348" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Rules &amp; Subsidies</text>
+  <text x="230" y="348" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Rule-priority matching, transactional replacements, batch reads &amp; finance breakdowns</text>
+  <text x="1020" y="348" fill="#ffa657" font-family="ui-monospace, monospace" font-size="12">Txns · Idempotent</text>
+  <line x1="1" y1="377" x2="1199" y2="377" stroke="#21262d" />
+
+  
+  <text x="24" y="414" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Auth &amp; Tenants</text>
+  <text x="230" y="414" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">UMS (auth/authz), Index (tenant configuration) &amp; RBAC across multi-tenant services</text>
+  <text x="1020" y="414" fill="#7ee787" font-family="ui-monospace, monospace" font-size="12">UMS · Index · RBAC</text>
+</svg>
