@@ -1,40 +1,22 @@
-<!-- HEADER -->
+\<!-- HEADER -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=190&section=header&text=Muhammad%20Waqas&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Engineering%20Scalable%20Digital%20Experiences&descAlignY=58&animation=fadeIn" width="100%" />
-</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=190&section=header&text=Muhammad%20Waqas&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Engineering%20Scalable%20Digital%20Experiences&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:2563EB,100:7C3AED\&height=190\&section=header\&text=Muhammad%20Waqas\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=Engineering%20Scalable%20Digital%20Experiences\&descAlignY=58\&animation=fadeIn)" width="100%" /> \</p>
 
-<h1 align="center">Muhammad Waqas</h1>
+\<h3 align="center">Senior Software Engineer | Backend & Full-Stack Engineering\</h3>
 
-<h3 align="center">Senior Software Engineer | Backend & Full-Stack Engineering</h3>
+\<p align="center">   \<a href="[https://linkedin.com/in/muhammad-waqas-41635b288](https://linkedin.com/in/muhammad-waqas-41635b288)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:abdullahwaqas22\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<img src="[https://img.shields.io/badge/Lahore-Pakistan-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Lahore-Pakistan-7C3AED?style=for-the-badge\&logo=googlemaps\&logoColor=white)" /> \</p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/muhammad-waqas-41635b288">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:abdullahwaqas22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Lahore-Pakistan-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs+%26+Distributed+Workflows;Crafting+Modern+Full-Stack+Applications;Turning+Complex+Business+Logic+Into+Software" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs+%26+Distributed+Workflows;Crafting+Modern+Full-Stack+Applications;Turning+Complex+Business+Logic+Into+Software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs+%26+Distributed+Workflows;Crafting+Modern+Full-Stack+Applications;Turning+Complex+Business+Logic+Into+Software)" />
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Senior Software Engineer** with 6 years of experience building enterprise-grade web applications, backend services, REST APIs, and multi-tenant business platforms.
+Senior Software Engineer with 6 years of experience building scalable enterprise applications, backend services, and full-stack solutions.
 
-My work spans the entire software development lifecycle — from designing backend services and building frontend experiences to integrating third-party systems, optimizing databases, and supporting production environments.
-
-- 🔭 Enterprise applications, distributed workflows, and backend systems.
-- ⚙️ API design, full-stack development, and system integrations.
-- 🏗️ Document-generation systems and multi-tenant architecture.
-- ☁️ Cloud infrastructure, containerization, and observability.
-- 🧪 Automated testing, performance optimization, and production reliability.
+Focused on API development, system integrations, database optimization, multi-tenant architecture, and production engineering.
 
 ---
 
