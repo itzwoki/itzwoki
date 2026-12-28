@@ -86,7 +86,3 @@
 <p align="center">
   <img src="./footer.svg" alt="Footer" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0D1117&height=100&section=footer" width="100%" />
-</p>
