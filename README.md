@@ -54,16 +54,11 @@
 </div>
 
 ---
-## 🚀 Engineering Highlights
+## Engineering Highlights
 
-| Domain | What I Shipped | Key Signals |
-| :--- | :--- | :--- |
-| **Document Engine** | Lead dev on PDF, DOCX, HTML & text workflows: dynamic templates, form editing, annotations, watermarks, bookmarks & conversion | `Lead Dev` · `S3` |
-| **Infra & Cost** | Migrated legacy VM PDF-conversion services to Kubernetes and wired Grafana error tracking | `-$2,000/mo` · `K8s` |
-| **Finance & Quoting** | Built quoting, proposals, onboarding, underwriting & lifecycle flows for **LANE** (BMW finance) and **Link** (UK dealer + Salesforce) | `Multi-App` · `CRM` |
-| **Data & Locking** | Implemented PostgreSQL range-conflict checks, advisory locking, indexing, query optimization & connection pooling | `Concurrency` · `SQL` |
-| **Rules & Subsidies** | Shipped rule-priority matching, transactional replacements, batch reads & finance-breakdown calculations | `Idempotent` · `Txns` |
-| **Auth & Tenants** | Worked on **UMS** (auth/authz), **Index** (tenant config) & RBAC across multi-tenant services | `RBAC` · `Tenants` |
+<p align="center">
+  <img src="./highlights.svg" alt="Engineering Highlights" width="100%" />
+</p>
 
 ## 🤝 Let's Connect
 
