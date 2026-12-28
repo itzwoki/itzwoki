@@ -60,7 +60,7 @@
   <img src="./highlights.svg" alt="Engineering Highlights" width="100%" />
 </p>
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   I'm always interested in connecting with engineers, founders, and teams<br/>
@@ -68,13 +68,23 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/muhammad-waqas-41635b288">LinkedIn</a> •
-  <a href="mailto:abdullahwaqas22@gmail.com">Email</a> •
-  <a href="https://github.com/itzwoki">GitHub</a>
+  <a href="https://www.linkedin.com/in/muhammad-waqas-41635b288">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:abdullahwaqas22@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/itzwoki">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 <p align="center">
-  <i>Good software solves problems. Great engineering makes those solutions scalable.</i>
+  <em>Good software solves problems. Great engineering makes those solutions scalable.</em>
+</p>
+
+<p align="center">
+  <img src="./footer.svg" alt="Footer" width="100%" />
 </p>
 
 <p align="center">
