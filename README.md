@@ -1,23 +1,25 @@
-# <p align="center">Muhammad Waqas</p>
+<!-- HEADER -->
 
 <p align="center">
-  <strong>Senior Software Engineer | Backend & Full-Stack Engineering</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=190&section=header&text=Muhammad%20Waqas&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Engineering%20Scalable%20Digital%20Experiences&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs+%26+Business+Workflows;Crafting+Modern+Full-Stack+Applications" />
-</p>
+<h1 align="center">Muhammad Waqas</h1>
+
+<h3 align="center">Senior Software Engineer | Backend & Full-Stack Engineering</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/muhammad-waqas-41635b288">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:abdullahwaqas22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/itzwoki">
-    <img src="https://img.shields.io/badge/GitHub-itzwoki-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/Lahore-Pakistan-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Engineering+RESTful+APIs+%26+Distributed+Workflows;Crafting+Modern+Full-Stack+Applications;Turning+Complex+Business+Logic+Into+Software" />
 </p>
 
 ---
@@ -26,75 +28,75 @@
 
 I'm a **Senior Software Engineer** with 6 years of experience building enterprise-grade web applications, backend services, REST APIs, and multi-tenant business platforms.
 
-My work spans backend engineering, frontend development, third-party integrations, database optimization, document-generation workflows, and production infrastructure.
+My work spans the entire software development lifecycle — from designing backend services and building frontend experiences to integrating third-party systems, optimizing databases, and supporting production environments.
 
-- 🔭 Working on enterprise applications and distributed business workflows.
-- ⚙️ Focused on backend engineering, API design, and full-stack development.
-- 🏗️ Experienced in document-generation systems and multi-tenant architecture.
-- ☁️ Working with cloud infrastructure, containerization, and observability.
-- 🧪 Interested in scalable systems, clean architecture, and automated testing.
+- 🔭 Enterprise applications, distributed workflows, and backend systems.
+- ⚙️ API design, full-stack development, and system integrations.
+- 🏗️ Document-generation systems and multi-tenant architecture.
+- ☁️ Cloud infrastructure, containerization, and observability.
+- 🧪 Automated testing, performance optimization, and production reliability.
 
 ---
 
 ## 🛠️ Technology Stack
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,go,html,css" height="32" />
+<p align="center">
+  <strong>LANGUAGES</strong><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,go,html,css" height="38"/>
   <br/>
-  <sub>Python · JavaScript · TypeScript · Go · HTML5 · CSS3</sub>
+  Python · JavaScript · TypeScript · Go · HTML5 · CSS3
 </p>
 
-### Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" height="32" />
+<p align="center">
+  <strong>BACKEND & APIs</strong><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" height="38"/>
   <br/>
-  <sub>FastAPI · Flask · Node.js · Express.js · REST APIs · Async Services</sub>
+  FastAPI · Flask · Node.js · Express.js · REST APIs
 </p>
 
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,redux" height="32" />
+<p align="center">
+  <strong>FRONTEND</strong><br/>
+  <img src="https://skillicons.dev/icons?i=react,vite,redux" height="38"/>
   <br/>
-  <sub>React.js · Vite · Redux · React Query · State Management</sub>
+  React.js · Vite · Redux · React Query · TypeScript
 </p>
 
-### Databases & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,aws,azure,docker,kubernetes" height="32" />
+<p align="center">
+  <strong>DATABASES & INFRASTRUCTURE</strong><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,aws,azure,docker,kubernetes" height="38"/>
   <br/>
-  <sub>PostgreSQL · MySQL · MongoDB · Redis · AWS · Azure · Docker · Kubernetes</sub>
+  PostgreSQL · MySQL · MongoDB · Redis · AWS · Azure · Docker · Kubernetes
 </p>
 
-### Engineering Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,grafana" height="32" />
+<p align="center">
+  <strong>ENGINEERING TOOLS</strong><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,grafana" height="38"/>
   <br/>
-  <sub>Git · GitHub · GitHub Actions · Postman · Grafana · Azure DevOps · pytest</sub>
+  Git · GitHub · GitHub Actions · Postman · Grafana · Azure DevOps · pytest
 </p>
 
 ---
 
 ## 🚀 Engineering Highlights
 
-| Area | Contributions |
+| Area | Engineering Contributions |
 |---|---|
-| Document Engineering | PDF, DOCX, HTML and text processing, dynamic templates, annotations, form editing and conversion workflows. |
-| Infrastructure | Kubernetes migration of legacy document-conversion workloads, contributing to approximately $2,000/month in infrastructure savings. |
-| Enterprise Applications | Finance calculations, dealer quoting, proposals, onboarding and application lifecycle workflows. |
-| Database Engineering | PostgreSQL optimization, indexing, range-conflict validation and advisory locking. |
-| Multi-Tenant Systems | Tenant configuration, authentication, authorization and RBAC. |
-| Business Logic | Financial calculations, rule matching, transactional updates and batch processing. |
-| Observability | Grafana monitoring, production troubleshooting and error investigation. |
+| **Document Engineering** | PDF, DOCX, HTML, and text processing; dynamic templates, annotations, form editing, and conversion workflows. |
+| **Infrastructure** | Contributed to migrating legacy document-conversion workloads to Kubernetes, helping reduce infrastructure costs by approximately $2,000/month. |
+| **Enterprise Applications** | Finance calculation platforms, dealer quoting, proposals, onboarding, and application lifecycle workflows. |
+| **Database Engineering** | PostgreSQL indexing, query optimization, range-conflict validation, and advisory locking. |
+| **Multi-Tenant Systems** | Tenant configuration, authentication, authorization, and role-based access control. |
+| **Business Logic** | Financial calculations, rule matching, transactional updates, and batch-processing workflows. |
+| **Observability** | Grafana monitoring and production error investigation. |
 
 ---
 
 ## 🤝 Let's Connect
+
+<p align="center">
+  I'm always interested in connecting with engineers, founders, and teams<br/>
+  building impactful products and solving interesting engineering challenges.
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/muhammad-waqas-41635b288">LinkedIn</a> •
