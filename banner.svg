@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070e" />
+      <stop offset="50%" stop-color="#0a0f1f" />
+      <stop offset="100%" stop-color="#09071a" />
+    </linearGradient>
+
+    
+    <radialGradient id="horizonGlow" cx="50%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45" />
+      <stop offset="40%" stop-color="#7c3aed" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#05070e" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#dbeafe" />
+      <stop offset="100%" stop-color="#93c5fd" />
+    </linearGradient>
+
+    
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0" />
+      <stop offset="30%" stop-color="#60a5fa" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="floorClip">
+      <rect x="0" y="196" width="1200" height="124" />
+    </clipPath>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14" />
+    </clipPath>
+
+    <style>
+      @keyframes gridScroll {
+        0%   { transform: translateY(0px); opacity: 0.2; }
+        15%  { opacity: 0.9; }
+        100% { transform: translateY(124px); opacity: 0.1; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px) translateX(0px); }
+        50%      { transform: translateY(-14px) translateX(10px); }
+      }
+      @keyframes floatReverse {
+        0%, 100% { transform: translateY(0px) translateX(0px); }
+        50%      { transform: translateY(12px) translateX(-12px); }
+      }
+      @keyframes sweep {
+        0%   { transform: translateX(-400px); }
+        100% { transform: translateX(1600px); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50%      { opacity: 0.35; transform: scale(0.8); }
+      }
+      @keyframes titleFloat {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-4px); }
+      }
+
+      .gline-1 { animation: gridScroll 3.2s linear infinite; animation-delay: 0s; }
+      .gline-2 { animation: gridScroll 3.2s linear infinite; animation-delay: -0.64s; }
+      .gline-3 { animation: gridScroll 3.2s linear infinite; animation-delay: -1.28s; }
+      .gline-4 { animation: gridScroll 3.2s linear infinite; animation-delay: -1.92s; }
+      .gline-5 { animation: gridScroll 3.2s linear infinite; animation-delay: -2.56s; }
+
+      .orb1 { animation: floatSlow 9s ease-in-out infinite; }
+      .orb2 { animation: floatReverse 11s ease-in-out infinite; }
+      .scan { animation: sweep 5.5s ease-in-out infinite; }
+      .dot  { animation: pulseDot 2s ease-in-out infinite; transform-origin: 48px 38px; }
+      .hero { animation: titleFloat 5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    
+    <rect width="1200" height="320" fill="url(#bg)" />
+    <rect width="1200" height="320" fill="url(#horizonGlow)" />
+
+    
+    <circle class="orb1" cx="210" cy="110" r="190" fill="url(#orbCyan)" />
+    <circle class="orb2" cx="980" cy="95" r="210" fill="url(#orbPurple)" />
+
+    
+    <g fill="#cbd5e1" opacity="0.45">
+      <circle cx="92" cy="54" r="1.2" /><circle cx="178" cy="132" r="1" />
+      <circle cx="290" cy="40" r="1.4" /><circle cx="420" cy="78" r="1" />
+      <circle cx="540" cy="28" r="1.1" /><circle cx="690" cy="64" r="1.3" />
+      <circle cx="810" cy="42" r="1" /><circle cx="930" cy="118" r="1.4" />
+      <circle cx="1050" cy="58" r="1.1" /><circle cx="1120" cy="140" r="1.2" />
+    </g>
+
+    
+    <g clip-path="url(#floorClip)">
+      
+      <line x1="0" y1="196" x2="1200" y2="196" stroke="#38bdf8" stroke-width="1.5" opacity="0.8" filter="url(#glow)" />
+
+      
+      <g stroke="url(#gridFade)" stroke-width="1">
+        <line x1="600" y1="196" x2="-300" y2="320" />
+        <line x1="600" y1="196" x2="-100" y2="320" />
+        <line x1="600" y1="196" x2="100" y2="320" />
+        <line x1="600" y1="196" x2="275" y2="320" />
+        <line x1="600" y1="196" x2="440" y2="320" />
+        <line x1="600" y1="196" x2="600" y2="320" />
+        <line x1="600" y1="196" x2="760" y2="320" />
+        <line x1="600" y1="196" x2="925" y2="320" />
+        <line x1="600" y1="196" x2="1100" y2="320" />
+        <line x1="600" y1="196" x2="1300" y2="320" />
+        <line x1="600" y1="196" x2="1500" y2="320" />
+      </g>
+
+      
+      <g stroke="#60a5fa" stroke-width="1.2">
+        <line class="gline-1" x1="0" y1="196" x2="1200" y2="196" />
+        <line class="gline-2" x1="0" y1="196" x2="1200" y2="196" />
+        <line class="gline-3" x1="0" y1="196" x2="1200" y2="196" />
+        <line class="gline-4" x1="0" y1="196" x2="1200" y2="196" />
+        <line class="gline-5" x1="0" y1="196" x2="1200" y2="196" />
+      </g>
+    </g>
+
+    
+    <circle class="dot" cx="48" cy="38" r="4.5" fill="#22c55e" filter="url(#glow)" />
+    <text x="64" y="42" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">SYSTEMS ONLINE // LAHORE, PK</text>
+    <text x="1152" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">EST. 2020</text>
+
+    
+    <g class="hero" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="900" font-size="96" letter-spacing="3">
+      
+      <text x="605" y="153" fill="#1e1b4b">ItzWoki</text>
+      <text x="604" y="152" fill="#312e81">ItzWoki</text>
+      <text x="603" y="151" fill="#4338ca">ItzWoki</text>
+      <text x="602" y="150" fill="#1d4ed8">ItzWoki</text>
+      <text x="601" y="149" fill="#2563eb">ItzWoki</text>
+      
+      <text x="600" y="148" fill="#38bdf8" opacity="0.35" filter="url(#glow)">ItzWoki</text>
+      
+      <text x="600" y="148" fill="url(#titleGrad)">ItzWoki</text>
+    </g>
+
+    
+    <text x="600" y="182" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="4">SENIOR SOFTWARE ENGINEER  •  SYSTEMS THAT SCALE</text>
+
+    
+    <polygon class="scan" points="-120,0 120,0 -40,320 -280,320" fill="url(#sheen)" />
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="14" fill="none" stroke="#334155" stroke-width="1.5" />
+  </g>
+</svg>
