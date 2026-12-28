@@ -1,7 +1,7 @@
 <!-- HEADER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=190&section=header&text=Muhammad%20Waqas&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Engineering%20Scalable%20Digital%20Experiences&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:090D16,45:1D4ED8,78:7C3AED,100:06B6D4&height=215&section=header&text=ItzWoki&fontSize=62&fontColor=FFFFFF&fontAlignY=44&desc=SYSTEMS%20THAT%20DON'T%20FLINCH%20UNDER%20LOAD&descAlignY=69&stroke=58A6FF&strokeWidth=2&animation=twinkling" width="100%" />
 </p>
 
 <h3 align="center">Senior Software Engineer | Backend & Full-Stack Engineering</h3>
