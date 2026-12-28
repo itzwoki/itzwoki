@@ -29,45 +29,58 @@ Focused on API development, system integrations, database optimization, multi-te
 
 ---
 
-## 🛠️ Technology Stack
+## Technical Stack
 
-<p align="center">
-  <strong>LANGUAGES</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,go,html,css" height="38"/>
-  <br/>
-  Python · JavaScript · TypeScript · Go · HTML5 · CSS3
-</p>
-
-<p align="center">
-  <strong>BACKEND & APIs</strong><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" height="38"/>
-  <br/>
-  FastAPI · Flask · Node.js · Express.js · REST APIs
-</p>
-
-<p align="center">
-  <strong>FRONTEND</strong><br/>
-  <img src="https://skillicons.dev/icons?i=react,vite,redux" height="38"/>
-  <br/>
-  React.js · Vite · Redux · React Query · TypeScript
-</p>
-
-<p align="center">
-  <strong>DATABASES & INFRASTRUCTURE</strong><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,aws,azure,docker,kubernetes" height="38"/>
-  <br/>
-  PostgreSQL · MySQL · MongoDB · Redis · AWS · Azure · Docker · Kubernetes
-</p>
-
-<p align="center">
-  <strong>ENGINEERING TOOLS</strong><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,grafana" height="38"/>
-  <br/>
-  Git · GitHub · GitHub Actions · Postman · Grafana · Azure DevOps · pytest
-</p>
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>LANGUAGES</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" />
+      <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" />
+      <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" />
+      <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=1572B6" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>BACKEND &amp; APIs</strong><br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" />
+      <img src="https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933" />
+      <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/REST_APIs-161b22?style=flat-square&logo=swagger&logoColor=85EA2D" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>FRONTEND</strong><br/><br/>
+      <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=646CFF" />
+      <img src="https://img.shields.io/badge/React_Query-161b22?style=flat-square&logo=reactquery&logoColor=FF4154" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>DATABASES &amp; CACHING</strong><br/><br/>
+      <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" />
+      <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" />
+      <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1" />
+      <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>INFRASTRUCTURE &amp; OPS</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5" />
+      <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" />
+      <img src="https://img.shields.io/badge/AWS_S3-161b22?style=flat-square&logo=amazons3&logoColor=569A31" />
+      <img src="https://img.shields.io/badge/Azure-161b22?style=flat-square&logo=microsoftazure&logoColor=0078D4" />
+      <img src="https://img.shields.io/badge/Grafana-161b22?style=flat-square&logo=grafana&logoColor=F46800" />
+      <img src="https://img.shields.io/badge/Azure_DevOps-161b22?style=flat-square&logo=azuredevops&logoColor=0078D7" />
+      <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=0A9EDC" />
+    </td>
+  </tr>
+</table>
 ---
-
 ## 🚀 Engineering Highlights
 
 | Area | Engineering Contributions |
