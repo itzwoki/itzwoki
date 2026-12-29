@@ -75,19 +75,19 @@
   <line x1="1.5" y1="322" x2="898.5" y2="322" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="362" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Data &amp;</text>
-  <text x="24" y="385" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Locking</text>
-  <text x="216" y="362" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">PostgreSQL range-conflict checks, advisory locks,</text>
-  <text x="216" y="385" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">indexing, query tuning &amp; connection pooling</text>
-  <text x="708" y="374" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Postgres · Locks</text>
+  <text x="24" y="362" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Concurrency &amp;</text>
+  <text x="24" y="385" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Storage</text>
+  <text x="216" y="362" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Eliminated race conditions and slow reads via range</text>
+  <text x="216" y="385" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">validation, advisory locks, indexing &amp; pooling</text>
+  <text x="708" y="374" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Race-Safe · Scale</text>
   <line x1="1.5" y1="408" x2="898.5" y2="408" stroke="#21262d" stroke-width="1.5" />
 
   
-  <text x="24" y="448" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Rules &amp;</text>
-  <text x="24" y="471" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Subsidies</text>
-  <text x="216" y="448" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Deterministic incentive &amp; subsidy matching with atomic</text>
-  <text x="216" y="471" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">overrides, batch reads &amp; finance-breakdown math</text>
-  <text x="708" y="460" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Pricing Engine · ACID</text>
+  <text x="24" y="448" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Pricing &amp;</text>
+  <text x="24" y="471" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Incentives</text>
+  <text x="216" y="448" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">Built deterministic rebate &amp; subsidy engines that</text>
+  <text x="216" y="471" fill="#d0d7de" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17">prevent duplicate discounts in live finance quotes</text>
+  <text x="708" y="460" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">Quote Accuracy · ACID</text>
   <line x1="1.5" y1="494" x2="898.5" y2="494" stroke="#21262d" stroke-width="1.5" />
 
   
