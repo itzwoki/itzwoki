@@ -152,7 +152,7 @@
 
     
     <circle class="dot" cx="48" cy="38" r="4.5" fill="#22c55e" filter="url(#glow)" />
-    <text x="64" y="42" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">SYSTEMS ONLINE // LAHORE, PK</text>
+    <text x="64" y="42" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">CURRENTLY @ NETSOL TECH // LAHORE, PK</text>
     <text x="1152" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">EST. 2020</text>
 
     
